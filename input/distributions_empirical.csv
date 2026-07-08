@@ -1,0 +1,13 @@
+model_name,country,response,n,prop
+empirical,Argentina,not at all interested,210,0.2702702702702703
+empirical,Argentina,not very interested,240,0.3088803088803089
+empirical,Argentina,somewhat interested,252,0.32432432432432434
+empirical,Argentina,very interested,75,0.09652509652509653
+empirical,United States,not at all interested,138,0.09324324324324325
+empirical,United States,not very interested,331,0.22364864864864864
+empirical,United States,somewhat interested,665,0.44932432432432434
+empirical,United States,very interested,346,0.23378378378378378
+empirical,Uruguay,not at all interested,258,0.31851851851851853
+empirical,Uruguay,not very interested,143,0.1765432098765432
+empirical,Uruguay,somewhat interested,230,0.2839506172839506
+empirical,Uruguay,very interested,179,0.22098765432098766

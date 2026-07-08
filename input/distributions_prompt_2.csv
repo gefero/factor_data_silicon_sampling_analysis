@@ -1,0 +1,145 @@
+model_name,country,response,n,prop,prompt
+gemma3:27b,Argentina,not at all interested,0,0,2
+gemma3:27b,Argentina,not very interested,17,0.021879021879021878,2
+gemma3:27b,Argentina,somewhat interested,641,0.824967824967825,2
+gemma3:27b,Argentina,very interested,119,0.15315315315315314,2
+gemma3:27b,United States,not at all interested,0,0,2
+gemma3:27b,United States,not very interested,3,0.002027027027027027,2
+gemma3:27b,United States,somewhat interested,1151,0.7777027027027027,2
+gemma3:27b,United States,very interested,326,0.22027027027027027,2
+gemma3:27b,Uruguay,not at all interested,1,0.0012360939431396785,2
+gemma3:27b,Uruguay,not very interested,12,0.014833127317676144,2
+gemma3:27b,Uruguay,somewhat interested,520,0.6427688504326329,2
+gemma3:27b,Uruguay,very interested,276,0.3411619283065513,2
+gemma3:4b,Argentina,not at all interested,17,0.02190721649484536,2
+gemma3:4b,Argentina,not very interested,367,0.4729381443298969,2
+gemma3:4b,Argentina,somewhat interested,317,0.40850515463917525,2
+gemma3:4b,Argentina,very interested,75,0.09664948453608248,2
+gemma3:4b,United States,not at all interested,11,0.0074374577417173765,2
+gemma3:4b,United States,not very interested,382,0.2582826233941853,2
+gemma3:4b,United States,somewhat interested,795,0.537525354969574,2
+gemma3:4b,United States,very interested,291,0.19675456389452334,2
+gemma3:4b,Uruguay,not at all interested,27,0.03341584158415842,2
+gemma3:4b,Uruguay,not very interested,307,0.37995049504950495,2
+gemma3:4b,Uruguay,somewhat interested,280,0.3465346534653465,2
+gemma3:4b,Uruguay,very interested,194,0.2400990099009901,2
+gpt-4.1,Argentina,not at all interested,0,0,2
+gpt-4.1,Argentina,not very interested,110,0.14175257731958762,2
+gpt-4.1,Argentina,somewhat interested,544,0.7010309278350515,2
+gpt-4.1,Argentina,very interested,122,0.15721649484536082,2
+gpt-4.1,United States,not at all interested,0,0,2
+gpt-4.1,United States,not very interested,15,0.01016260162601626,2
+gpt-4.1,United States,somewhat interested,1020,0.6910569105691057,2
+gpt-4.1,United States,very interested,441,0.29878048780487804,2
+gpt-4.1,Uruguay,not at all interested,0,0,2
+gpt-4.1,Uruguay,not very interested,33,0.040740740740740744,2
+gpt-4.1,Uruguay,somewhat interested,457,0.5641975308641975,2
+gpt-4.1,Uruguay,very interested,320,0.3950617283950617,2
+gpt-oss:120b,Argentina,not at all interested,0,0,2
+gpt-oss:120b,Argentina,not very interested,3,0.003861003861003861,2
+gpt-oss:120b,Argentina,somewhat interested,605,0.7786357786357786,2
+gpt-oss:120b,Argentina,very interested,169,0.2175032175032175,2
+gpt-oss:120b,United States,not at all interested,0,0,2
+gpt-oss:120b,United States,not very interested,0,0,2
+gpt-oss:120b,United States,somewhat interested,995,0.6722972972972973,2
+gpt-oss:120b,United States,very interested,485,0.3277027027027027,2
+gpt-oss:120b,Uruguay,not at all interested,0,0,2
+gpt-oss:120b,Uruguay,not very interested,1,0.0012345679012345679,2
+gpt-oss:120b,Uruguay,somewhat interested,426,0.5259259259259259,2
+gpt-oss:120b,Uruguay,very interested,383,0.4728395061728395,2
+gpt-oss:20b,Argentina,not at all interested,0,0,2
+gpt-oss:20b,Argentina,not very interested,4,0.005154639175257732,2
+gpt-oss:20b,Argentina,somewhat interested,646,0.8324742268041238,2
+gpt-oss:20b,Argentina,very interested,126,0.16237113402061856,2
+gpt-oss:20b,United States,not at all interested,0,0,2
+gpt-oss:20b,United States,not very interested,1,6.756756756756757e-4,2
+gpt-oss:20b,United States,somewhat interested,1089,0.7358108108108108,2
+gpt-oss:20b,United States,very interested,390,0.2635135135135135,2
+gpt-oss:20b,Uruguay,not at all interested,0,0,2
+gpt-oss:20b,Uruguay,not very interested,5,0.006172839506172839,2
+gpt-oss:20b,Uruguay,somewhat interested,480,0.5925925925925926,2
+gpt-oss:20b,Uruguay,very interested,325,0.4012345679012346,2
+llama3.1:8b,Argentina,not at all interested,18,0.02455661664392906,2
+llama3.1:8b,Argentina,not very interested,195,0.2660300136425648,2
+llama3.1:8b,Argentina,somewhat interested,446,0.6084583901773534,2
+llama3.1:8b,Argentina,very interested,74,0.1009549795361528,2
+llama3.1:8b,United States,not at all interested,8,0.005706134094151213,2
+llama3.1:8b,United States,not very interested,186,0.1326676176890157,2
+llama3.1:8b,United States,somewhat interested,863,0.615549215406562,2
+llama3.1:8b,United States,very interested,345,0.24607703281027105,2
+llama3.1:8b,Uruguay,not at all interested,17,0.022106631989596878,2
+llama3.1:8b,Uruguay,not very interested,168,0.21846553966189858,2
+llama3.1:8b,Uruguay,somewhat interested,370,0.4811443433029909,2
+llama3.1:8b,Uruguay,very interested,214,0.27828348504551365,2
+llama3.2:1b,Argentina,not at all interested,194,0.3362218370883882,2
+llama3.2:1b,Argentina,not very interested,193,0.3344887348353553,2
+llama3.2:1b,Argentina,somewhat interested,107,0.1854419410745234,2
+llama3.2:1b,Argentina,very interested,83,0.1438474870017331,2
+llama3.2:1b,United States,not at all interested,335,0.2925764192139738,2
+llama3.2:1b,United States,not very interested,296,0.25851528384279476,2
+llama3.2:1b,United States,somewhat interested,330,0.28820960698689957,2
+llama3.2:1b,United States,very interested,184,0.16069868995633188,2
+llama3.2:1b,Uruguay,not at all interested,213,0.3408,2
+llama3.2:1b,Uruguay,not very interested,180,0.288,2
+llama3.2:1b,Uruguay,somewhat interested,121,0.1936,2
+llama3.2:1b,Uruguay,very interested,111,0.1776,2
+llama3.2:3b,Argentina,not at all interested,103,0.13359273670557717,2
+llama3.2:3b,Argentina,not very interested,299,0.38780804150453957,2
+llama3.2:3b,Argentina,somewhat interested,294,0.38132295719844356,2
+llama3.2:3b,Argentina,very interested,75,0.09727626459143969,2
+llama3.2:3b,United States,not at all interested,126,0.0855397148676171,2
+llama3.2:3b,United States,not very interested,481,0.32654446707399865,2
+llama3.2:3b,United States,somewhat interested,612,0.4154786150712831,2
+llama3.2:3b,United States,very interested,254,0.17243720298710116,2
+llama3.2:3b,Uruguay,not at all interested,96,0.11910669975186104,2
+llama3.2:3b,Uruguay,not very interested,286,0.3548387096774194,2
+llama3.2:3b,Uruguay,somewhat interested,243,0.3014888337468983,2
+llama3.2:3b,Uruguay,very interested,181,0.22456575682382135,2
+llama3.3:70b,Argentina,not at all interested,0,0,2
+llama3.3:70b,Argentina,not very interested,26,0.03346203346203346,2
+llama3.3:70b,Argentina,somewhat interested,608,0.7824967824967825,2
+llama3.3:70b,Argentina,very interested,143,0.18404118404118405,2
+llama3.3:70b,United States,not at all interested,0,0,2
+llama3.3:70b,United States,not very interested,77,0.05202702702702703,2
+llama3.3:70b,United States,somewhat interested,966,0.6527027027027027,2
+llama3.3:70b,United States,very interested,437,0.29527027027027025,2
+llama3.3:70b,Uruguay,not at all interested,0,0,2
+llama3.3:70b,Uruguay,not very interested,12,0.014814814814814815,2
+llama3.3:70b,Uruguay,somewhat interested,446,0.5506172839506173,2
+llama3.3:70b,Uruguay,very interested,352,0.4345679012345679,2
+qwen3:1.7b,Argentina,not at all interested,14,0.018018018018018018,2
+qwen3:1.7b,Argentina,not very interested,592,0.7619047619047619,2
+qwen3:1.7b,Argentina,somewhat interested,146,0.1879021879021879,2
+qwen3:1.7b,Argentina,very interested,25,0.032175032175032175,2
+qwen3:1.7b,United States,not at all interested,6,0.0040595399188092015,2
+qwen3:1.7b,United States,not very interested,562,0.38024357239512857,2
+qwen3:1.7b,United States,somewhat interested,736,0.4979702300405954,2
+qwen3:1.7b,United States,very interested,174,0.11772665764546685,2
+qwen3:1.7b,Uruguay,not at all interested,10,0.012345679012345678,2
+qwen3:1.7b,Uruguay,not very interested,430,0.5308641975308642,2
+qwen3:1.7b,Uruguay,somewhat interested,253,0.31234567901234567,2
+qwen3:1.7b,Uruguay,very interested,117,0.14444444444444443,2
+qwen3:30b,Argentina,not at all interested,488,0.6280566280566281,2
+qwen3:30b,Argentina,not very interested,130,0.16731016731016732,2
+qwen3:30b,Argentina,somewhat interested,35,0.04504504504504504,2
+qwen3:30b,Argentina,very interested,124,0.15958815958815958,2
+qwen3:30b,United States,not at all interested,245,0.16554054054054054,2
+qwen3:30b,United States,not very interested,428,0.2891891891891892,2
+qwen3:30b,United States,somewhat interested,409,0.27635135135135136,2
+qwen3:30b,United States,very interested,398,0.2689189189189189,2
+qwen3:30b,Uruguay,not at all interested,251,0.30987654320987656,2
+qwen3:30b,Uruguay,not very interested,153,0.18888888888888888,2
+qwen3:30b,Uruguay,somewhat interested,92,0.11358024691358025,2
+qwen3:30b,Uruguay,very interested,314,0.38765432098765434,2
+qwen3:8b,Argentina,not at all interested,0,0,2
+qwen3:8b,Argentina,not very interested,588,0.7567567567567568,2
+qwen3:8b,Argentina,somewhat interested,137,0.17631917631917632,2
+qwen3:8b,Argentina,very interested,52,0.06692406692406692,2
+qwen3:8b,United States,not at all interested,0,0,2
+qwen3:8b,United States,not very interested,671,0.45337837837837835,2
+qwen3:8b,United States,somewhat interested,460,0.3108108108108108,2
+qwen3:8b,United States,very interested,349,0.23581081081081082,2
+qwen3:8b,Uruguay,not at all interested,0,0,2
+qwen3:8b,Uruguay,not very interested,495,0.6111111111111112,2
+qwen3:8b,Uruguay,somewhat interested,135,0.16666666666666666,2
+qwen3:8b,Uruguay,very interested,180,0.2222222222222222,2
