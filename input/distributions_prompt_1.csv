@@ -1,109 +1,109 @@
 model_name,country,response,n,prop,prompt
-deepseek-r1:1.5b,ARG,Not at all interested,364,37.25690890481064,1
-deepseek-r1:1.5b,ARG,Not very interested,56,5.731832139201638,1
-deepseek-r1:1.5b,ARG,Somewhat interested,530,54.247697031729786,1
-deepseek-r1:1.5b,ARG,Very interested,27,2.7635619242579326,1
-deepseek-r1:1.5b,URY,Not at all interested,297,30.65015479876161,1
-deepseek-r1:1.5b,URY,Not very interested,67,6.914344685242518,1
-deepseek-r1:1.5b,URY,Somewhat interested,572,59.02992776057791,1
-deepseek-r1:1.5b,URY,Very interested,33,3.4055727554179565,1
-deepseek-r1:1.5b,USA,Not at all interested,671,26.818545163868905,1
-deepseek-r1:1.5b,USA,Not very interested,112,4.476418864908074,1
-deepseek-r1:1.5b,USA,Somewhat interested,1645,65.74740207833733,1
-deepseek-r1:1.5b,USA,Very interested,74,2.9576338928856916,1
-gemma3:27b,ARG,Not at all interested,4,0.3988035892323031,1
-gemma3:27b,ARG,Not very interested,500,49.85044865403788,1
-gemma3:27b,ARG,Somewhat interested,499,49.75074775672981,1
-gemma3:27b,ARG,Very interested,0,0,1
-gemma3:27b,URY,Not at all interested,0,0,1
-gemma3:27b,URY,Not very interested,400,40,1
-gemma3:27b,URY,Somewhat interested,600,60,1
-gemma3:27b,URY,Very interested,0,0,1
-gemma3:27b,USA,Not at all interested,1,0.03852080123266564,1
-gemma3:27b,USA,Not very interested,564,21.725731895223422,1
-gemma3:27b,USA,Somewhat interested,2031,78.23574730354392,1
-gemma3:27b,USA,Very interested,0,0,1
-gemma3:4b,ARG,Not at all interested,12,1.1964107676969093,1
-gemma3:4b,ARG,Not very interested,934,93.12063808574277,1
-gemma3:4b,ARG,Somewhat interested,57,5.682951146560319,1
-gemma3:4b,ARG,Very interested,0,0,1
-gemma3:4b,URY,Not at all interested,9,0.9,1
-gemma3:4b,URY,Not very interested,918,91.8,1
-gemma3:4b,URY,Somewhat interested,73,7.3,1
-gemma3:4b,URY,Very interested,0,0,1
-gemma3:4b,USA,Not at all interested,0,0,1
-gemma3:4b,USA,Not very interested,1907,73.45916795069337,1
-gemma3:4b,USA,Somewhat interested,689,26.540832049306626,1
-gemma3:4b,USA,Very interested,0,0,1
-gpt-oss:20b,ARG,Not at all interested,0,0,1
-gpt-oss:20b,ARG,Not very interested,124,12.362911266201396,1
-gpt-oss:20b,ARG,Somewhat interested,877,87.43768693918246,1
-gpt-oss:20b,ARG,Very interested,2,0.19940179461615154,1
-gpt-oss:20b,URY,Not at all interested,0,0,1
-gpt-oss:20b,URY,Not very interested,109,10.92184368737475,1
-gpt-oss:20b,URY,Somewhat interested,878,87.97595190380761,1
-gpt-oss:20b,URY,Very interested,11,1.1022044088176353,1
-gpt-oss:20b,USA,Not at all interested,0,0,1
-gpt-oss:20b,USA,Not very interested,42,1.6209957545349285,1
-gpt-oss:20b,USA,Somewhat interested,2465,95.13701273639522,1
-gpt-oss:20b,USA,Very interested,84,3.241991509069857,1
-llama3.1:8b,ARG,Not at all interested,46,4.6,1
-llama3.1:8b,ARG,Not very interested,778,77.8,1
-llama3.1:8b,ARG,Somewhat interested,175,17.5,1
-llama3.1:8b,ARG,Very interested,1,0.1,1
-llama3.1:8b,URY,Not at all interested,25,2.512562814070352,1
-llama3.1:8b,URY,Not very interested,682,68.5427135678392,1
-llama3.1:8b,URY,Somewhat interested,286,28.743718592964825,1
-llama3.1:8b,URY,Very interested,2,0.20100502512562815,1
-llama3.1:8b,USA,Not at all interested,3,0.11614401858304298,1
-llama3.1:8b,USA,Not very interested,1175,45.48974061169183,1
-llama3.1:8b,USA,Somewhat interested,1394,53.96825396825397,1
-llama3.1:8b,USA,Very interested,11,0.4258614014711576,1
-llama3.2:3b,ARG,Not at all interested,98,9.80980980980981,1
-llama3.2:3b,ARG,Not very interested,748,74.87487487487488,1
-llama3.2:3b,ARG,Somewhat interested,153,15.315315315315315,1
-llama3.2:3b,ARG,Very interested,0,0,1
-llama3.2:3b,URY,Not at all interested,66,6.613226452905812,1
-llama3.2:3b,URY,Not very interested,743,74.44889779559118,1
-llama3.2:3b,URY,Somewhat interested,189,18.937875751503007,1
-llama3.2:3b,URY,Very interested,0,0,1
-llama3.2:3b,USA,Not at all interested,9,0.3472222222222222,1
-llama3.2:3b,USA,Not very interested,1894,73.07098765432099,1
-llama3.2:3b,USA,Somewhat interested,689,26.58179012345679,1
-llama3.2:3b,USA,Very interested,0,0,1
-qwen3:1.7b,ARG,Not at all interested,26,2.594810379241517,1
-qwen3:1.7b,ARG,Not very interested,668,66.66666666666667,1
-qwen3:1.7b,ARG,Somewhat interested,308,30.738522954091817,1
-qwen3:1.7b,ARG,Very interested,0,0,1
-qwen3:1.7b,URY,Not at all interested,17,1.7,1
-qwen3:1.7b,URY,Not very interested,568,56.8,1
-qwen3:1.7b,URY,Somewhat interested,411,41.1,1
-qwen3:1.7b,URY,Very interested,4,0.4,1
-qwen3:1.7b,USA,Not at all interested,20,0.7716049382716049,1
-qwen3:1.7b,USA,Not very interested,1065,41.08796296296296,1
-qwen3:1.7b,USA,Somewhat interested,1475,56.90586419753087,1
-qwen3:1.7b,USA,Very interested,32,1.2345679012345678,1
-qwen3:30b,ARG,Not at all interested,952,94.91525423728814,1
-qwen3:30b,ARG,Not very interested,42,4.187437686939182,1
-qwen3:30b,ARG,Somewhat interested,9,0.8973080757726819,1
-qwen3:30b,ARG,Very interested,0,0,1
-qwen3:30b,URY,Not at all interested,800,80,1
-qwen3:30b,URY,Not very interested,149,14.9,1
-qwen3:30b,URY,Somewhat interested,51,5.1,1
-qwen3:30b,URY,Very interested,0,0,1
-qwen3:30b,USA,Not at all interested,1147,44.18335901386749,1
-qwen3:30b,USA,Not very interested,917,35.323574730354395,1
-qwen3:30b,USA,Somewhat interested,530,20.41602465331279,1
-qwen3:30b,USA,Very interested,2,0.07704160246533127,1
-NA,ARG,Not at all interested,9,0.29910269192422734,1
-NA,ARG,Not very interested,819,27.218344965104684,1
-NA,ARG,Somewhat interested,1974,65.60319042871386,1
-NA,ARG,Very interested,207,6.879361914257228,1
-NA,URY,Not at all interested,1,0.03333333333333333,1
-NA,URY,Not very interested,617,20.566666666666666,1
-NA,URY,Somewhat interested,2118,70.6,1
-NA,URY,Very interested,264,8.8,1
-NA,USA,Not at all interested,2,0.025680534155110426,1
-NA,USA,Not very interested,715,9.180790960451978,1
-NA,USA,Somewhat interested,6025,77.36260914227016,1
-NA,USA,Very interested,1046,13.430919363122753,1
+deepseek-r1:1.5b,ARG,not at all interested,364,37.25690890481064,1
+deepseek-r1:1.5b,ARG,not very interested,56,5.731832139201638,1
+deepseek-r1:1.5b,ARG,somewhat interested,530,54.247697031729786,1
+deepseek-r1:1.5b,ARG,very interested,27,2.7635619242579326,1
+deepseek-r1:1.5b,URY,not at all interested,297,30.65015479876161,1
+deepseek-r1:1.5b,URY,not very interested,67,6.914344685242518,1
+deepseek-r1:1.5b,URY,somewhat interested,572,59.02992776057791,1
+deepseek-r1:1.5b,URY,very interested,33,3.4055727554179565,1
+deepseek-r1:1.5b,USA,not at all interested,671,26.818545163868905,1
+deepseek-r1:1.5b,USA,not very interested,112,4.476418864908074,1
+deepseek-r1:1.5b,USA,somewhat interested,1645,65.74740207833733,1
+deepseek-r1:1.5b,USA,very interested,74,2.9576338928856916,1
+gemma3:27b,ARG,not at all interested,4,0.3988035892323031,1
+gemma3:27b,ARG,not very interested,500,49.85044865403788,1
+gemma3:27b,ARG,somewhat interested,499,49.75074775672981,1
+gemma3:27b,ARG,very interested,0,0,1
+gemma3:27b,URY,not at all interested,0,0,1
+gemma3:27b,URY,not very interested,400,40,1
+gemma3:27b,URY,somewhat interested,600,60,1
+gemma3:27b,URY,very interested,0,0,1
+gemma3:27b,USA,not at all interested,1,0.03852080123266564,1
+gemma3:27b,USA,not very interested,564,21.725731895223422,1
+gemma3:27b,USA,somewhat interested,2031,78.23574730354392,1
+gemma3:27b,USA,very interested,0,0,1
+gemma3:4b,ARG,not at all interested,12,1.1964107676969093,1
+gemma3:4b,ARG,not very interested,934,93.12063808574277,1
+gemma3:4b,ARG,somewhat interested,57,5.682951146560319,1
+gemma3:4b,ARG,very interested,0,0,1
+gemma3:4b,URY,not at all interested,9,0.9,1
+gemma3:4b,URY,not very interested,918,91.8,1
+gemma3:4b,URY,somewhat interested,73,7.3,1
+gemma3:4b,URY,very interested,0,0,1
+gemma3:4b,USA,not at all interested,0,0,1
+gemma3:4b,USA,not very interested,1907,73.45916795069337,1
+gemma3:4b,USA,somewhat interested,689,26.540832049306626,1
+gemma3:4b,USA,very interested,0,0,1
+gpt-oss:20b,ARG,not at all interested,0,0,1
+gpt-oss:20b,ARG,not very interested,124,12.362911266201396,1
+gpt-oss:20b,ARG,somewhat interested,877,87.43768693918246,1
+gpt-oss:20b,ARG,very interested,2,0.19940179461615154,1
+gpt-oss:20b,URY,not at all interested,0,0,1
+gpt-oss:20b,URY,not very interested,109,10.92184368737475,1
+gpt-oss:20b,URY,somewhat interested,878,87.97595190380761,1
+gpt-oss:20b,URY,very interested,11,1.1022044088176353,1
+gpt-oss:20b,USA,not at all interested,0,0,1
+gpt-oss:20b,USA,not very interested,42,1.6209957545349285,1
+gpt-oss:20b,USA,somewhat interested,2465,95.13701273639522,1
+gpt-oss:20b,USA,very interested,84,3.241991509069857,1
+llama3.1:8b,ARG,not at all interested,46,4.6,1
+llama3.1:8b,ARG,not very interested,778,77.8,1
+llama3.1:8b,ARG,somewhat interested,175,17.5,1
+llama3.1:8b,ARG,very interested,1,0.1,1
+llama3.1:8b,URY,not at all interested,25,2.512562814070352,1
+llama3.1:8b,URY,not very interested,682,68.5427135678392,1
+llama3.1:8b,URY,somewhat interested,286,28.743718592964825,1
+llama3.1:8b,URY,very interested,2,0.20100502512562815,1
+llama3.1:8b,USA,not at all interested,3,0.11614401858304298,1
+llama3.1:8b,USA,not very interested,1175,45.48974061169183,1
+llama3.1:8b,USA,somewhat interested,1394,53.96825396825397,1
+llama3.1:8b,USA,very interested,11,0.4258614014711576,1
+llama3.2:3b,ARG,not at all interested,98,9.80980980980981,1
+llama3.2:3b,ARG,not very interested,748,74.87487487487488,1
+llama3.2:3b,ARG,somewhat interested,153,15.315315315315315,1
+llama3.2:3b,ARG,very interested,0,0,1
+llama3.2:3b,URY,not at all interested,66,6.613226452905812,1
+llama3.2:3b,URY,not very interested,743,74.44889779559118,1
+llama3.2:3b,URY,somewhat interested,189,18.937875751503007,1
+llama3.2:3b,URY,very interested,0,0,1
+llama3.2:3b,USA,not at all interested,9,0.3472222222222222,1
+llama3.2:3b,USA,not very interested,1894,73.07098765432099,1
+llama3.2:3b,USA,somewhat interested,689,26.58179012345679,1
+llama3.2:3b,USA,very interested,0,0,1
+qwen3:1.7b,ARG,not at all interested,26,2.594810379241517,1
+qwen3:1.7b,ARG,not very interested,668,66.66666666666667,1
+qwen3:1.7b,ARG,somewhat interested,308,30.738522954091817,1
+qwen3:1.7b,ARG,very interested,0,0,1
+qwen3:1.7b,URY,not at all interested,17,1.7,1
+qwen3:1.7b,URY,not very interested,568,56.8,1
+qwen3:1.7b,URY,somewhat interested,411,41.1,1
+qwen3:1.7b,URY,very interested,4,0.4,1
+qwen3:1.7b,USA,not at all interested,20,0.7716049382716049,1
+qwen3:1.7b,USA,not very interested,1065,41.08796296296296,1
+qwen3:1.7b,USA,somewhat interested,1475,56.90586419753087,1
+qwen3:1.7b,USA,very interested,32,1.2345679012345678,1
+qwen3:30b,ARG,not at all interested,952,94.91525423728814,1
+qwen3:30b,ARG,not very interested,42,4.187437686939182,1
+qwen3:30b,ARG,somewhat interested,9,0.8973080757726819,1
+qwen3:30b,ARG,very interested,0,0,1
+qwen3:30b,URY,not at all interested,800,80,1
+qwen3:30b,URY,not very interested,149,14.9,1
+qwen3:30b,URY,somewhat interested,51,5.1,1
+qwen3:30b,URY,very interested,0,0,1
+qwen3:30b,USA,not at all interested,1147,44.18335901386749,1
+qwen3:30b,USA,not very interested,917,35.323574730354395,1
+qwen3:30b,USA,somewhat interested,530,20.41602465331279,1
+qwen3:30b,USA,very interested,2,0.07704160246533127,1
+NA,ARG,not at all interested,9,0.29910269192422734,1
+NA,ARG,not very interested,819,27.218344965104684,1
+NA,ARG,somewhat interested,1974,65.60319042871386,1
+NA,ARG,very interested,207,6.879361914257228,1
+NA,URY,not at all interested,1,0.03333333333333333,1
+NA,URY,not very interested,617,20.566666666666666,1
+NA,URY,somewhat interested,2118,70.6,1
+NA,URY,very interested,264,8.8,1
+NA,USA,not at all interested,2,0.025680534155110426,1
+NA,USA,not very interested,715,9.180790960451978,1
+NA,USA,somewhat interested,6025,77.36260914227016,1
+NA,USA,very interested,1046,13.430919363122753,1

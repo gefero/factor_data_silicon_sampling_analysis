@@ -11,7 +11,7 @@ Table: Large language models used in the analysis, model type, approximate param
 |llama3.2         |Open-weight |1B         |Small    |2       | 
 |llama3.2         |Open-weight |3B         |Small    |1 & 2   |
 |gemma3           |Open-weight |4B         |Small    |1 & 2   |
-|gemma3           |Open-weight |27B        |Medium   |1       | 
+|gemma3           |Open-weight |27B        |Medium   |1 & 2   | 
 |GPT-4.1 Mini     |Proprietary |~15B       |Medium   |1       |
 |Gemini 2.5 Flash |Proprietary |~25B       |Medium   |1       |
 |GPT-4.1          |Proprietary |~175B      |Large    |1 & 2   |
