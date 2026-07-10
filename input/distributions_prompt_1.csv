@@ -1,4 +1,4 @@
-model_name,country,response,n,prop,prompt
+llm_model,country,response,n,prop,prompt
 deepseek-r1:1.5b,ARG,not at all interested,364,37.25690890481064,1
 deepseek-r1:1.5b,ARG,not very interested,56,5.731832139201638,1
 deepseek-r1:1.5b,ARG,somewhat interested,530,54.247697031729786,1
@@ -11,6 +11,18 @@ deepseek-r1:1.5b,USA,not at all interested,671,26.818545163868905,1
 deepseek-r1:1.5b,USA,not very interested,112,4.476418864908074,1
 deepseek-r1:1.5b,USA,somewhat interested,1645,65.74740207833733,1
 deepseek-r1:1.5b,USA,very interested,74,2.9576338928856916,1
+gemini-2.5-flash:25b,ARG,not at all interested,1,0.09970089730807577,1
+gemini-2.5-flash:25b,ARG,not very interested,33,3.2901296111665004,1
+gemini-2.5-flash:25b,ARG,somewhat interested,771,76.86939182452642,1
+gemini-2.5-flash:25b,ARG,very interested,198,19.740777666999,1
+gemini-2.5-flash:25b,URY,not at all interested,0,0,1
+gemini-2.5-flash:25b,URY,not very interested,34,3.4,1
+gemini-2.5-flash:25b,URY,somewhat interested,750,75,1
+gemini-2.5-flash:25b,URY,very interested,216,21.6,1
+gemini-2.5-flash:25b,USA,not at all interested,0,0,1
+gemini-2.5-flash:25b,USA,not very interested,62,2.3882896764252695,1
+gemini-2.5-flash:25b,USA,somewhat interested,1909,73.5362095531587,1
+gemini-2.5-flash:25b,USA,very interested,625,24.075500770416024,1
 gemma3:27b,ARG,not at all interested,4,0.3988035892323031,1
 gemma3:27b,ARG,not very interested,500,49.85044865403788,1
 gemma3:27b,ARG,somewhat interested,499,49.75074775672981,1
@@ -35,6 +47,30 @@ gemma3:4b,USA,not at all interested,0,0,1
 gemma3:4b,USA,not very interested,1907,73.45916795069337,1
 gemma3:4b,USA,somewhat interested,689,26.540832049306626,1
 gemma3:4b,USA,very interested,0,0,1
+gpt-4.1-mini:15b,ARG,not at all interested,1,0.09970089730807577,1
+gpt-4.1-mini:15b,ARG,not very interested,180,17.94616151545364,1
+gpt-4.1-mini:15b,ARG,somewhat interested,820,81.75473579262213,1
+gpt-4.1-mini:15b,ARG,very interested,2,0.19940179461615154,1
+gpt-4.1-mini:15b,URY,not at all interested,0,0,1
+gpt-4.1-mini:15b,URY,not very interested,90,9,1
+gpt-4.1-mini:15b,URY,somewhat interested,904,90.4,1
+gpt-4.1-mini:15b,URY,very interested,6,0.6,1
+gpt-4.1-mini:15b,USA,not at all interested,0,0,1
+gpt-4.1-mini:15b,USA,not very interested,165,6.3559322033898304,1
+gpt-4.1-mini:15b,USA,somewhat interested,2420,93.22033898305085,1
+gpt-4.1-mini:15b,USA,very interested,11,0.423728813559322,1
+gpt-4.1:176000b,ARG,not at all interested,7,0.6979062811565304,1
+gpt-4.1:176000b,ARG,not very interested,606,60.418743768693915,1
+gpt-4.1:176000b,ARG,somewhat interested,383,38.185443668993024,1
+gpt-4.1:176000b,ARG,very interested,7,0.6979062811565304,1
+gpt-4.1:176000b,URY,not at all interested,1,0.1,1
+gpt-4.1:176000b,URY,not very interested,493,49.3,1
+gpt-4.1:176000b,URY,somewhat interested,464,46.4,1
+gpt-4.1:176000b,URY,very interested,42,4.2,1
+gpt-4.1:176000b,USA,not at all interested,2,0.07704160246533127,1
+gpt-4.1:176000b,USA,not very interested,488,18.79815100154083,1
+gpt-4.1:176000b,USA,somewhat interested,1696,65.33127889060093,1
+gpt-4.1:176000b,USA,very interested,410,15.793528505392912,1
 gpt-oss:20b,ARG,not at all interested,0,0,1
 gpt-oss:20b,ARG,not very interested,124,12.362911266201396,1
 gpt-oss:20b,ARG,somewhat interested,877,87.43768693918246,1
@@ -95,15 +131,3 @@ qwen3:30b,USA,not at all interested,1147,44.18335901386749,1
 qwen3:30b,USA,not very interested,917,35.323574730354395,1
 qwen3:30b,USA,somewhat interested,530,20.41602465331279,1
 qwen3:30b,USA,very interested,2,0.07704160246533127,1
-NA,ARG,not at all interested,9,0.29910269192422734,1
-NA,ARG,not very interested,819,27.218344965104684,1
-NA,ARG,somewhat interested,1974,65.60319042871386,1
-NA,ARG,very interested,207,6.879361914257228,1
-NA,URY,not at all interested,1,0.03333333333333333,1
-NA,URY,not very interested,617,20.566666666666666,1
-NA,URY,somewhat interested,2118,70.6,1
-NA,URY,very interested,264,8.8,1
-NA,USA,not at all interested,2,0.025680534155110426,1
-NA,USA,not very interested,715,9.180790960451978,1
-NA,USA,somewhat interested,6025,77.36260914227016,1
-NA,USA,very interested,1046,13.430919363122753,1
