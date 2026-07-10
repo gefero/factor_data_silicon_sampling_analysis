@@ -5,7 +5,7 @@ Table: Large language models used in the analysis, model type, approximate param
 |DeepSeek-R1      |Open-weight |1.5B       |Small    |1       |
 |Qwen 3           |Open-weight |1.7B       |Small    |1 & 2   | 
 |Qwen 3           |Open-weight |8B         |Small    |2       | 
-|Qwen 3           |Open-weight |30B        |Medium   |1       | 
+|Qwen 3           |Open-weight |30B        |Medium   |1 & 2   | 
 |Llama 3.1        |Open-weight |8B         |Small    |1 & 2   | 
 |Llama 3.3        |Open-weight |70B        |Medium   |2       |  
 |llama3.2         |Open-weight |1B         |Small    |2       | 
